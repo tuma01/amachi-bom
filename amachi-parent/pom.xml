@@ -33,7 +33,7 @@
         <java.version>25</java.version>
         <maven.compiler.release>${java.version}</maven.compiler.release>
 
-        <!-- Build plugins: aligned with the pluginManagement of spring-boot-dependencies 4.1.2 -->
+        <!-- Build plugins: aligned with the pluginManagement of spring-boot-dependencies 4.1.4 -->
         <maven-clean-plugin.version>3.5.0</maven-clean-plugin.version>
         <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
         <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
@@ -48,7 +48,7 @@
         <maven-enforcer-plugin.version>3.6.3</maven-enforcer-plugin.version>
         <versions-maven-plugin.version>2.21.0</versions-maven-plugin.version>
         <build-helper-maven-plugin.version>3.6.2</build-helper-maven-plugin.version>
-        <native-maven-plugin.version>1.1.14</native-maven-plugin.version>
+        <native-maven-plugin.version>1.1.21</native-maven-plugin.version>
         <cyclonedx-maven-plugin.version>2.9.3</cyclonedx-maven-plugin.version>
 
         <!-- Build plugins not managed by Boot -->
