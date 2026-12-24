@@ -37,27 +37,27 @@
     -->
     <properties>
         <!-- Platforms (imported BOMs) -->
-        <org.springframework.boot.version>4.1.2</org.springframework.boot.version>
+        <org.springframework.boot.version>4.1.4</org.springframework.boot.version>
         <!-- 2025.1.x supports Boot 4.1 starting with 2025.1.2 -->
         <spring-cloud.version>2025.1.4</spring-cloud.version>
         <!-- Spring AI 2.0.x targets Boot 4.0/4.1 -->
         <spring-ai.version>2.0.2</spring-ai.version>
         <!--
           JUnit is imported BEFORE Spring Boot (first import wins) to align the whole test platform with
-          Cucumber 8, which is built on JUnit Platform 6.1. Boot 4.1.2 ships 6.0.3; 6.1 is a compatible minor.
+          Cucumber 8, which is built on JUnit Platform 6.1. Boot 4.1.4 ships 6.0.3; 6.1 is a compatible minor.
           Remove this override when Spring Boot ships JUnit 6.1 or later.
         -->
         <junit.version>6.1.3</junit.version>
         <cucumber.version>8.0.4</cucumber.version>
 
-        <!-- API contract (springdoc 3.2.0 is built on Boot 4.1.2 and swagger-core 2.2.55) -->
+        <!-- API contract (springdoc 3.2.0 is the last one built on Boot 4.1.x; 3.2.1 needs Boot 4.2) -->
         <springdoc.version>3.2.0</springdoc.version>
         <swagger-annotations.version>2.2.55</swagger-annotations.version>
 
         <!-- Security -->
         <jjwt.version>0.13.0</jjwt.version>
 
-        <!-- Code generation (lombok aligned with Boot 4.1.2; the property is used by annotation processor paths) -->
+        <!-- Code generation (lombok aligned with Boot 4.1.4; the property is used by annotation processor paths) -->
         <mapstruct.version>1.6.3</mapstruct.version>
         <lombok.version>1.18.48</lombok.version>
 
